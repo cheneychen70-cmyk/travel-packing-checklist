@@ -1,0 +1,12 @@
+{
+  "name": "travel-packing-checklist",
+  "version": "1.0.0",
+  "description": "12/4–12/12 合歡山・南投・高雄 9 日自駕旅遊｜手機版攜帶物品準備狀況登錄系統",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

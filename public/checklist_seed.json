@@ -1,0 +1,598 @@
+{
+  "title": "12/4–12/12 合歡山・南投・高雄 9 日自駕旅遊｜攜帶物品檢查清單（2 人份）",
+  "subtitle": "行程配置：2 人同行（無長輩）｜車輛：Mazda 3（已備雪鏈）｜住宿：百里莊園→松雪樓→香亭溫泉（私房湯池）→日月潭兆泓→麗堡汽車旅館→高雄御宿鳳山館",
+  "statuses": [
+    "未準備",
+    "已準備",
+    "隨身攜帶",
+    "免帶/已確認"
+  ],
+  "tips": [
+    "1. 雪鏈輔助包：工作手套、防水地墊、大塑膠袋單獨裝袋，放 Mazda 3 後車廂最外側。",
+    "2. 高山禦寒袋（12/4–12/7）：羽絨／刷毛、毛帽手套、羊毛襪集中一袋，入住松雪樓免翻找。",
+    "3. 休閒換洗衣物袋（12/8–12/12）：中低海拔與高雄輕便衣物分袋，前後段不混雜。",
+    "4. 隨身電子保溫：12/7 走合歡北西峰時，手機與行動電源務必放貼身內層口袋防低溫掉電。"
+  ],
+  "items": [
+    {
+      "id": 1,
+      "category": "一、證件與金流",
+      "subcategory": "個人證件",
+      "name": "身分證、健保卡",
+      "qty": "2 人份",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "12/4–12/12 全程住宿登記與醫療備用"
+    },
+    {
+      "id": 2,
+      "category": "一、證件與金流",
+      "subcategory": "行車證件",
+      "name": "駕照、行照、強制險／車險卡",
+      "qty": "1 份",
+      "ownerType": "駕駛",
+      "defaultStatus": "未準備",
+      "notes": "自駕必備，建議同步拍照存手機備份"
+    },
+    {
+      "id": 3,
+      "category": "一、證件與金流",
+      "subcategory": "支付工具",
+      "name": "足額現金（含百元鈔與零錢）",
+      "qty": "依需求",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "山區小店（馬告胡椒餅、炸杏鮑菇）及部分停車場僅收現金"
+    },
+    {
+      "id": 4,
+      "category": "一、證件與金流",
+      "subcategory": "支付工具",
+      "name": "信用卡、行動支付",
+      "qty": "各自攜帶",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "餐廳、加油站及市區消費使用"
+    },
+    {
+      "id": 5,
+      "category": "一、證件與金流",
+      "subcategory": "住宿憑證",
+      "name": "6 間旅宿訂房確認資訊",
+      "qty": "1 份",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "百里莊園、松雪樓、香亭溫泉民宿、兆泓旅宿、麗堡汽車旅館、御宿鳳山館"
+    },
+    {
+      "id": 6,
+      "category": "一、證件與金流",
+      "subcategory": "離線導航",
+      "name": "手機離線地圖與步道 GPX 軌跡",
+      "qty": "6 條步道",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "提前下載小奇萊、立鷹山、合歡北西峰、貓囒山、長源圳、杉林溪軌跡（北西峰後半段通訊弱）"
+    },
+    {
+      "id": 7,
+      "category": "二、行車與雪季裝備",
+      "subcategory": "雪季核心",
+      "name": "自備雪鏈組",
+      "qty": "1 組（2 輪）",
+      "ownerType": "駕駛",
+      "defaultStatus": "未準備",
+      "notes": "2016 Mazda 3 前驅輪胎規格；建議出發前在家先試裝確認扣具正常"
+    },
+    {
+      "id": 8,
+      "category": "二、行車與雪季裝備",
+      "subcategory": "雪鏈輔助包",
+      "name": "防水防滑工作手套",
+      "qty": "1–2 雙",
+      "ownerType": "駕駛",
+      "defaultStatus": "未準備",
+      "notes": "放後車廂最外側；低溫拆裝雪鏈防凍傷與刮傷"
+    },
+    {
+      "id": 9,
+      "category": "二、行車與雪季裝備",
+      "subcategory": "雪鏈輔助包",
+      "name": "防水地墊或折疊厚紙板",
+      "qty": "1 份",
+      "ownerType": "駕駛",
+      "defaultStatus": "未準備",
+      "notes": "放後車廂最外側；跪在結霜路面安裝時隔絕寒氣與濕氣"
+    },
+    {
+      "id": 10,
+      "category": "二、行車與雪季裝備",
+      "subcategory": "雪鏈輔助包",
+      "name": "大型厚塑膠袋或防水收納箱",
+      "qty": "1–2 個",
+      "ownerType": "駕駛",
+      "defaultStatus": "未準備",
+      "notes": "拆下雪鏈後裝沾滿泥水雪水的鏈條，保持後車廂乾爽"
+    },
+    {
+      "id": 11,
+      "category": "二、行車與雪季裝備",
+      "subcategory": "車用應變",
+      "name": "救車行動電源",
+      "qty": "1 組",
+      "ownerType": "駕駛",
+      "defaultStatus": "未準備",
+      "notes": "高山低溫易使電瓶電壓下降，緊急啟動備用"
+    },
+    {
+      "id": 12,
+      "category": "二、行車與雪季裝備",
+      "subcategory": "車用應變",
+      "name": "車用胎壓打氣機",
+      "qty": "1 台",
+      "ownerType": "駕駛",
+      "defaultStatus": "未準備",
+      "notes": "高海拔氣壓與低溫變化監測胎壓備用"
+    },
+    {
+      "id": 13,
+      "category": "二、行車與雪季裝備",
+      "subcategory": "行車視線",
+      "name": "玻璃防霧劑、超細纖維擦拭布",
+      "qty": "1 組",
+      "ownerType": "駕駛",
+      "defaultStatus": "未準備",
+      "notes": "高山內外溫差大，防止前擋與車窗起霧影響視線"
+    },
+    {
+      "id": 14,
+      "category": "二、行車與雪季裝備",
+      "subcategory": "車內充電",
+      "name": "車用充電器、手機架",
+      "qty": "1 組",
+      "ownerType": "駕駛",
+      "defaultStatus": "未準備",
+      "notes": "導航與行車期間維持手機電力"
+    },
+    {
+      "id": 15,
+      "category": "二、行車與雪季裝備",
+      "subcategory": "空間收納",
+      "name": "軟式旅行袋或登山背包（行李收納用）",
+      "qty": "2–3 件",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "Mazda 3 四門後車廂空間精巧，軟袋比硬殼行李箱更好塞入並留出雪鏈與伴手禮空間"
+    },
+    {
+      "id": 16,
+      "category": "三、高山健行與嚴寒裝備",
+      "subcategory": "背負行進",
+      "name": "單日健行背包（20–30L）＋防雨套",
+      "qty": "2 個",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "12/4–12/7 裝備用中層衣物、行動糧與保溫瓶；應對山區霧雨"
+    },
+    {
+      "id": 17,
+      "category": "三、高山健行與嚴寒裝備",
+      "subcategory": "背負行進",
+      "name": "登山杖",
+      "qty": "2 對",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "12/7 合歡北西峰陡上陡下及碎石坡極度省力護膝"
+    },
+    {
+      "id": 18,
+      "category": "三、高山健行與嚴寒裝備",
+      "subcategory": "照明裝備",
+      "name": "頭燈＋備用電池",
+      "qty": "2 組",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "12/7 北西峰摸早黑出發或下山延遲必備（12/10 凌晨貓囒山日出亦可用）"
+    },
+    {
+      "id": 19,
+      "category": "三、高山健行與嚴寒裝備",
+      "subcategory": "防滑選配",
+      "name": "簡易冰爪（視出發前天氣選配）",
+      "qty": "2 雙",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "若寒流報到、合歡北峰背陽面步道結冰時可大幅防滑"
+    },
+    {
+      "id": 20,
+      "category": "三、高山健行與嚴寒裝備",
+      "subcategory": "三層式穿搭",
+      "name": "排汗底層衣（美麗諾羊毛或化纖）",
+      "qty": "每人 2–3 件",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "忌穿純棉，流汗吹風極易失溫"
+    },
+    {
+      "id": 21,
+      "category": "三、高山健行與嚴寒裝備",
+      "subcategory": "三層式穿搭",
+      "name": "保暖中層衣（刷毛或輕量羽絨／化纖）",
+      "qty": "每人 1–2 件",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "行進間依體感穿脫調節體溫"
+    },
+    {
+      "id": 22,
+      "category": "三、高山健行與嚴寒裝備",
+      "subcategory": "三層式穿搭",
+      "name": "防風防水硬殼外套",
+      "qty": "2 件",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "抵擋合歡稜線刺骨強風與山區霧雨"
+    },
+    {
+      "id": 23,
+      "category": "三、高山健行與嚴寒裝備",
+      "subcategory": "三層式穿搭",
+      "name": "防風健行長褲（可內搭保暖緊身褲）",
+      "qty": "每人 1–2 件",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "松雪樓夜間 0°C 以下及北西峰稜線防風保暖"
+    },
+    {
+      "id": 24,
+      "category": "三、高山健行與嚴寒裝備",
+      "subcategory": "保暖配件",
+      "name": "保暖毛帽（務必能遮住耳朵）",
+      "qty": "2 頂",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "頭部與耳朵防風保暖，預防冷風吹拂頭痛"
+    },
+    {
+      "id": 25,
+      "category": "三、高山健行與嚴寒裝備",
+      "subcategory": "保暖配件",
+      "name": "脖圍／魔術頭巾",
+      "qty": "2 條",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "防止冷風從領口灌入，兼作口鼻防寒"
+    },
+    {
+      "id": 26,
+      "category": "三、高山健行與嚴寒裝備",
+      "subcategory": "保暖配件",
+      "name": "防風保暖手套（具觸控功能佳）",
+      "qty": "2 雙",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "12/7 合歡北西峰拉繩與持杖必備"
+    },
+    {
+      "id": 27,
+      "category": "三、高山健行與嚴寒裝備",
+      "subcategory": "足部裝備",
+      "name": "美麗諾羊毛厚襪",
+      "qty": "每人 3–4 雙",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "高海拔濕冷衣物不易乾，多備替換防起水泡"
+    },
+    {
+      "id": 28,
+      "category": "三、高山健行與嚴寒裝備",
+      "subcategory": "足部裝備",
+      "name": "登山鞋（中高筒防水或高抓地力越野鞋）",
+      "qty": "2 雙",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "應對小奇萊泥濘與北西峰碎石岩壁（建議穿著寬楦緩震鞋款保護下坡足部）"
+    },
+    {
+      "id": 29,
+      "category": "四、行動糧與飲水補給",
+      "subcategory": "飲水容器",
+      "name": "保溫瓶（500–750ml）",
+      "qty": "2 支",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "12/7 早上於松雪樓裝滿熱水，在稜線冷風中喝熱水能快速回溫"
+    },
+    {
+      "id": 30,
+      "category": "四、行動糧與飲水補給",
+      "subcategory": "飲水容器",
+      "name": "運動水壺／水袋",
+      "qty": "2 個",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "12/7 北西峰每人總飲水量（含保溫瓶）建議備足 1.5–2L"
+    },
+    {
+      "id": 31,
+      "category": "四、行動糧與飲水補給",
+      "subcategory": "12/4 午餐",
+      "name": "12/4 中途午餐補給",
+      "qty": "2 人份",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "12/4 上山前於埔里或霧社採買飯糰、麵包、滷味等方便攜帶的食物"
+    },
+    {
+      "id": 32,
+      "category": "四、行動糧與飲水補給",
+      "subcategory": "12/7 行動糧",
+      "name": "主食類行動糧（飯糰、麵包、鹹餅乾）",
+      "qty": "2 人份",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "12/7 合歡北西峰全日使用，免開火、好吞嚥"
+    },
+    {
+      "id": 33,
+      "category": "四、行動糧與飲水補給",
+      "subcategory": "12/7 行動糧",
+      "name": "快速能量點心（堅果、果乾、能量棒）",
+      "qty": "2 人份",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "高海拔低溫會讓軟糖與巧克力變硬，建議選堅果棒或好咬點心"
+    },
+    {
+      "id": 34,
+      "category": "四、行動糧與飲水補給",
+      "subcategory": "電解質補充",
+      "name": "鹽糖或電解質沖泡粉",
+      "qty": "數包／顆",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "預防長距離陡坡流汗抽筋"
+    },
+    {
+      "id": 35,
+      "category": "四、行動糧與飲水補給",
+      "subcategory": "無痕山林",
+      "name": "夾鏈袋／隨身垃圾袋",
+      "qty": "數個",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "落實無痕山林，將所有果皮與包裝袋帶下山"
+    },
+    {
+      "id": 36,
+      "category": "五、中低海拔與溫泉休閒衣物",
+      "subcategory": "12/8–12/11 穿搭",
+      "name": "長袖薄上衣／透氣排汗衫",
+      "qty": "每人 2–3 件",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "12/8–12/11 埔里、日月潭、小半天、杉林溪白天步行微汗使用"
+    },
+    {
+      "id": 37,
+      "category": "五、中低海拔與溫泉休閒衣物",
+      "subcategory": "12/8–12/11 穿搭",
+      "name": "薄防風保暖外套",
+      "qty": "2 件",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "12/10 凌晨貓囒山等日出、12/11 杉林溪（約 12–18°C 且濕氣重）穿著"
+    },
+    {
+      "id": 38,
+      "category": "五、中低海拔與溫泉休閒衣物",
+      "subcategory": "12/8–12/11 穿搭",
+      "name": "好活動的休閒長褲",
+      "qty": "每人 2 件",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "中低海拔步道與景點日常穿搭"
+    },
+    {
+      "id": 39,
+      "category": "五、中低海拔與溫泉休閒衣物",
+      "subcategory": "12/8–12/11 穿搭",
+      "name": "止滑休閒鞋／健走鞋",
+      "qty": "2 雙",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "12/9 觀音瀑布、12/10 貓囒山與長源圳、12/11 杉林溪常有濕氣或青苔石階，注意鞋底止滑"
+    },
+    {
+      "id": 40,
+      "category": "五、中低海拔與溫泉休閒衣物",
+      "subcategory": "12/11–12/12 高雄",
+      "name": "短袖上衣與薄外套",
+      "qty": "每人 1–2 套",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "12/11 晚間～12/12 高雄鳳山住宿，12 月白天溫暖、早晚微涼"
+    },
+    {
+      "id": 41,
+      "category": "五、中低海拔與溫泉休閒衣物",
+      "subcategory": "12/11–12/12 高雄",
+      "name": "寬鬆舒適居家睡衣",
+      "qty": "每人 1–2 套",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "12/11–12/12 在御宿汽車旅館鳳山館充分休息放鬆"
+    },
+    {
+      "id": 42,
+      "category": "五、中低海拔與溫泉休閒衣物",
+      "subcategory": "貼身衣物",
+      "name": "一般內衣褲（可搭 2–3 套免洗內褲）",
+      "qty": "每人 9 天份",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "高山日使用免洗內褲可大幅減輕回程髒衣量"
+    },
+    {
+      "id": 43,
+      "category": "五、中低海拔與溫泉休閒衣物",
+      "subcategory": "泡湯配件",
+      "name": "髮圈／浴帽（私房湯池不需泳衣泳帽）",
+      "qty": "依需求",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "12/8 香亭溫泉民宿為房內私房溫泉浴池，已免帶泳衣泳帽"
+    },
+    {
+      "id": 44,
+      "category": "六、個人醫藥與防護盥洗",
+      "subcategory": "常備用藥",
+      "name": "止痛藥（不含高山症預防用藥）",
+      "qty": "1 盒",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "緩解北西峰劇烈運動後肌肉痠痛或冷風頭痛（依需求已排除高山症藥）"
+    },
+    {
+      "id": 45,
+      "category": "六、個人醫藥與防護盥洗",
+      "subcategory": "常備用藥",
+      "name": "腸胃藥、暈車藥",
+      "qty": "1 份",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "清境至合歡山、杉林溪十二生肖彎山路多彎，備用安心"
+    },
+    {
+      "id": 46,
+      "category": "六、個人醫藥與防護盥洗",
+      "subcategory": "外傷與護足",
+      "name": "OK繃、防水敷料、人工皮／水泡貼",
+      "qty": "1 份",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "長距離下坡預防腳跟或腳趾起水泡"
+    },
+    {
+      "id": 47,
+      "category": "六、個人醫藥與防護盥洗",
+      "subcategory": "外傷與護足",
+      "name": "肌內效貼布或護膝、酸痛貼布／凝膠",
+      "qty": "1 份",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "12/7 北西峰陡下坡後舒緩腿部與膝蓋負擔"
+    },
+    {
+      "id": 48,
+      "category": "六、個人醫藥與防護盥洗",
+      "subcategory": "氣候防護",
+      "name": "高係數防曬乳、抗 UV 太陽眼鏡",
+      "qty": "2 份",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "高山紫外線極強，若遇積雪反光刺眼"
+    },
+    {
+      "id": 49,
+      "category": "六、個人醫藥與防護盥洗",
+      "subcategory": "氣候防護",
+      "name": "高保濕護唇膏、凡士林",
+      "qty": "2 份",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "預防高山寒風乾裂與長距離行走皮膚摩擦"
+    },
+    {
+      "id": 50,
+      "category": "六、個人醫藥與防護盥洗",
+      "subcategory": "氣候防護",
+      "name": "保濕乳液",
+      "qty": "1 瓶",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "松雪樓暖氣房與高山空氣極度乾燥，睡前加強保濕"
+    },
+    {
+      "id": 51,
+      "category": "六、個人醫藥與防護盥洗",
+      "subcategory": "個人盥洗",
+      "name": "牙刷、牙膏、刮鬍刀、梳子",
+      "qty": "2 份",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "配合旅宿環保政策不提供一次性備品，務必自備"
+    },
+    {
+      "id": 52,
+      "category": "六、個人醫藥與防護盥洗",
+      "subcategory": "個人盥洗",
+      "name": "習慣的洗沐旅行組、小毛巾",
+      "qty": "1 組",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "12/11 杉林溪若遇山霧水氣可隨時擦拭"
+    },
+    {
+      "id": 53,
+      "category": "七、3C充電與日常小物",
+      "subcategory": "電力線材",
+      "name": "手機與運動手錶充電線（含磁吸線）",
+      "qty": "2 組",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "確認雙方手機與運動手錶專屬充電線皆帶齊（無單眼／空拍設備）"
+    },
+    {
+      "id": 54,
+      "category": "七、3C充電與日常小物",
+      "subcategory": "電力線材",
+      "name": "行動電源（10,000–20,000mAh）＋多孔快充頭",
+      "qty": "1–2 組",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "松雪樓插座較少，多孔頭共用省事；北西峰行進時放貼身口袋保溫"
+    },
+    {
+      "id": 55,
+      "category": "七、3C充電與日常小物",
+      "subcategory": "雨具保暖",
+      "name": "輕便折疊傘",
+      "qty": "2 把",
+      "ownerType": "各自",
+      "defaultStatus": "未準備",
+      "notes": "12/9 觀音瀑布水氣與 12/11 杉林溪午後山嵐備用"
+    },
+    {
+      "id": 56,
+      "category": "七、3C充電與日常小物",
+      "subcategory": "雨具保暖",
+      "name": "暖暖包（手握式＋貼式）",
+      "qty": "約 10 片",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "松雪樓清晨與 12/10 凌晨貓囒山等日出時非常實用"
+    },
+    {
+      "id": 57,
+      "category": "七、3C充電與日常小物",
+      "subcategory": "清潔收納",
+      "name": "濕紙巾、面紙、乾洗手",
+      "qty": "數包",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "高山公廁或行動糧用餐前後清潔雙手"
+    },
+    {
+      "id": 58,
+      "category": "七、3C充電與日常小物",
+      "subcategory": "清潔收納",
+      "name": "大型環保購物袋／行李收納袋",
+      "qty": "2–3 個",
+      "ownerType": "共用",
+      "defaultStatus": "未準備",
+      "notes": "12/8 埔里與 12/10 南投沿途採買伴手禮分裝用"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1E4D3B" />
+  <title>合歡山・南投・高雄 9日自駕｜攜帶物品準備登錄</title>
+  <meta name="description" content="12/4–12/12 合歡山、南投、高雄 9 日自駕旅遊手機版攜帶物品檢查與個別人員準備進度登錄系統。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Sticky Top Header + Progress Bar -->
+    <header class="sticky-header" id="stickyHeader">
+      <div class="header-inner">
+        <div class="header-top-row">
+          <div class="trip-brand">
+            <span class="trip-date-tag">12/4–12/12 · 9日自駕</span>
+            <h1 class="trip-title">合歡山・南投・高雄 裝備登錄</h1>
+          </div>
+          <div class="header-actions">
+            <span class="sync-badge" id="syncBadge" title="伺服器同步狀態">
+              <span class="sync-dot"></span>
+              <span id="syncText">同步中</span>
+            </span>
+            <button type="button" class="identity-btn" id="openMemberModalBtn" aria-label="設定或切換登錄人員">
+              <span class="identity-avatar" id="activeActorDot"></span>
+              <span id="activeActorLabel">選擇人員</span>
+              <span class="chevron">▾</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Primary Preparation Progress Bar -->
+        <section class="progress-panel" aria-label="準備狀態進度條">
+          <div class="progress-summary-row">
+            <div class="progress-label-group">
+              <span class="progress-scope-title" id="progressScopeTitle">全團總準備進度</span>
+              <span class="progress-fraction tabular" id="progressFraction">0 / 0 項已完成</span>
+            </div>
+            <div class="progress-percent-wrap">
+              <span class="progress-percent tabular" id="progressPercent">0%</span>
+            </div>
+          </div>
+
+          <div class="segmented-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="mainProgressBar">
+            <div class="bar-seg seg-packed" id="segPacked" style="width: 0%"></div>
+            <div class="bar-seg seg-carry" id="segCarry" style="width: 0%"></div>
+            <div class="bar-seg seg-exempt" id="segExempt" style="width: 0%"></div>
+          </div>
+
+          <div class="status-legend-row tabular" id="statusLegendRow">
+            <span class="legend-item"><i class="dot dot-packed"></i>已準備 <strong id="cntPacked">0</strong></span>
+            <span class="legend-item"><i class="dot dot-carry"></i>隨身攜帶 <strong id="cntCarry">0</strong></span>
+            <span class="legend-item"><i class="dot dot-exempt"></i>免帶/確認 <strong id="cntExempt">0</strong></span>
+            <span class="legend-item"><i class="dot dot-unready"></i>未準備 <strong id="cntUnready">0</strong></span>
+          </div>
+
+          <!-- Individual Member Switcher + Individual Progress -->
+          <div class="member-tabs" id="memberTabs" role="tablist" aria-label="切換人員檢視"></div>
+        </section>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- Trip Info & Collapsible Overview/Tips -->
+      <section class="overview-card">
+        <button type="button" class="overview-toggle" id="overviewToggleBtn" aria-expanded="false">
+          <div class="overview-toggle-left">
+            <span class="overview-icon">📊</span>
+            <div>
+              <div class="overview-toggle-title">分區進度統計 &amp; 行前分袋收納建議</div>
+              <div class="overview-toggle-sub" id="tripSubtitle">Mazda 3（已備雪鏈）· 6 間旅宿</div>
+            </div>
+          </div>
+          <span class="overview-chevron" id="overviewChevron">展開 ▾</span>
+        </button>
+
+        <div class="overview-body" id="overviewBody" hidden>
+          <div class="category-stats-grid" id="categoryStatsGrid"></div>
+          <div class="tips-box">
+            <h2 class="tips-heading">行前分袋收納建議</h2>
+            <ul class="tips-list" id="tipsList"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Search & Filters -->
+      <section class="controls-panel" aria-label="搜尋與篩選">
+        <div class="search-row">
+          <div class="search-input-wrap">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              placeholder="搜尋物品、子分類或備註（例：雪鏈、松雪樓）"
+              autocomplete="off"
+            />
+            <button type="button" id="clearSearchBtn" class="clear-search-btn" hidden aria-label="清除搜尋">✕</button>
+          </div>
+          <button type="button" id="openAddModalBtn" class="add-item-btn">+ 新增</button>
+        </div>
+
+        <div class="filter-chips-row" id="statusFilterRow">
+          <button type="button" class="filter-chip active" data-filter="all">全部項目</button>
+          <button type="button" class="filter-chip" data-filter="unready">未準備</button>
+          <button type="button" class="filter-chip" data-filter="ready">已完成</button>
+          <button type="button" class="filter-chip" data-filter="personal">各自攜帶</button>
+          <button type="button" class="filter-chip" data-filter="shared">共用 / 駕駛</button>
+        </div>
+
+        <div class="category-pills-scroll" id="categoryPillsRow"></div>
+      </section>
+
+      <!-- Checklist Container -->
+      <section class="checklist-sections" id="checklistContainer" aria-live="polite"></section>
+    </main>
+
+    <!-- Bottom Utility Bar -->
+    <footer class="bottom-bar">
+      <div class="bottom-bar-inner">
+        <button type="button" class="bottom-tool-btn" id="openActivityBtn">🕒 紀錄</button>
+        <button type="button" class="bottom-tool-btn" id="manageMembersBtn">👥 成員</button>
+        <button type="button" class="bottom-tool-btn" id="shareSyncBtn">📤 同步給旅伴</button>
+        <button type="button" class="bottom-tool-btn" id="exportCsvBtn">📥 匯出</button>
+      </div>
+    </footer>
+
+    <!-- First-Time / Identity Selection Modal -->
+    <div class="modal-backdrop" id="identityModal" hidden>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="identityModalTitle">
+        <div class="modal-header">
+          <h2 id="identityModalTitle">選擇你的登錄身份</h2>
+          <button type="button" class="modal-close" data-close="identityModal" aria-label="關閉">✕</button>
+        </div>
+        <p class="modal-desc">
+          系統會記住你的身份與每次點選的準備狀況，重新進入網頁不會清除紀錄。
+        </p>
+        <div class="identity-choice-list" id="identityChoiceList"></div>
+        <div class="modal-footer-links">
+          <button type="button" class="text-link-btn" id="switchToManageMembersBtn">✏️ 修改成員名稱或新增同行者</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Manage Members Modal -->
+    <div class="modal-backdrop" id="membersModal" hidden>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="membersModalTitle">
+        <div class="modal-header">
+          <h2 id="membersModalTitle">同行人員管理</h2>
+          <button type="button" class="modal-close" data-close="membersModal" aria-label="關閉">✕</button>
+        </div>
+        <p class="modal-desc">可修改成員稱呼（例如改為真實姓名或暱稱），並指定誰負責「駕駛」裝備。</p>
+        <form id="membersForm">
+          <div id="membersEditorList" class="members-editor-list"></div>
+          <button type="button" class="secondary-btn full-width" id="addMemberRowBtn">+ 新增同行人員</button>
+          <div class="modal-actions">
+            <button type="button" class="ghost-btn" data-close="membersModal">取消</button>
+            <button type="submit" class="primary-btn">儲存名單</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Add Custom Item Modal -->
+    <div class="modal-backdrop" id="addItemModal" hidden>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="addItemModalTitle">
+        <div class="modal-header">
+          <h2 id="addItemModalTitle">新增攜帶物品</h2>
+          <button type="button" class="modal-close" data-close="addItemModal" aria-label="關閉">✕</button>
+        </div>
+        <form id="addItemForm" class="form-stack">
+          <label class="form-field">
+            <span>物品名稱 *</span>
+            <input type="text" id="newItemName" required placeholder="例如：備用眼鏡、雪地墨鏡" maxlength="60" />
+          </label>
+          <div class="form-row-2">
+            <label class="form-field">
+              <span>裝備分區 *</span>
+              <select id="newItemCategory" required></select>
+            </label>
+            <label class="form-field">
+              <span>負責／歸屬</span>
+              <select id="newItemOwner">
+                <option value="各自">各自（每人獨立登錄）</option>
+                <option value="共用">共用（團隊共同確認）</option>
+                <option value="駕駛">駕駛（車輛專屬）</option>
+              </select>
+            </label>
+          </div>
+          <div class="form-row-2">
+            <label class="form-field">
+              <span>子分類</span>
+              <input type="text" id="newItemSubcat" placeholder="例如：個人配件" maxlength="24" />
+            </label>
+            <label class="form-field">
+              <span>建議數量</span>
+              <input type="text" id="newItemQty" placeholder="例如：2 副" maxlength="20" />
+            </label>
+          </div>
+          <label class="form-field">
+            <span>適用行程與備註說明</span>
+            <textarea id="newItemNotes" rows="2" placeholder="選填：使用時機或注意事項" maxlength="150"></textarea>
+          </label>
+          <div class="modal-actions">
+            <button type="button" class="ghost-btn" data-close="addItemModal">取消</button>
+            <button type="submit" class="primary-btn">加入清單</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Activity Log Modal -->
+    <div class="modal-backdrop" id="activityModal" hidden>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="activityModalTitle">
+        <div class="modal-header">
+          <h2 id="activityModalTitle">最新登錄動態</h2>
+          <button type="button" class="modal-close" data-close="activityModal" aria-label="關閉">✕</button>
+        </div>
+        <div id="activityList" class="activity-list"></div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
